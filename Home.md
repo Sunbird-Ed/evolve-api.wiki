@@ -133,7 +133,9 @@ Create a systemd service : `vi /etc/systemd/system/evolve.service` with the foll
     [Install]
     WantedBy=multi-user.target
 
-14. Start the evolve service and enable it on boot
+14. Reload the daemon, start the evolve service and enable it on boot
+
+`sudo systemctl daemon-reload`
 
 `sudo service evolve start && sudo systemctl enable evolve.service`
 
