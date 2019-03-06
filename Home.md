@@ -48,6 +48,7 @@ Add the following variables to .bashrc (Variables left empty on purpose in this 
      export EVOLVE_DB_USER=""
      export EVOLVE_DB_PASSWORD=""
      export EVOLVE_DB_HOST=""
+     export EVOLVE_SECRET_KEY=""
      export AZURE_ACCOUNT_KEY=""
      export AZURE_ACCOUNT_NAME=""
      export AZURE_CONTAINER=""
@@ -114,6 +115,7 @@ Make a new file in the root of the code directory for Gunicorn configuration : `
           'EVOLVE_SECRET_KEY=',
           'EVOLVE_ALLOWED_HOSTS=',
           'EVOLVE_DEBUG='
+          'EVOLVE_SECRET_KEY='
     ]
 
 
@@ -155,6 +157,7 @@ Edit default in /etc/nginx/sites-available/ :
            server_name _; # Replace the underscore with your domain name
     
            location /api {
+                   rewrite ^/api/?(.*) /$1 break;
                    proxy_pass http://localhost:5000;
                    proxy_set_header Host $host;
                    proxy_set_header X-Real-IP $remote_addr;
