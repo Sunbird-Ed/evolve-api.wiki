@@ -114,7 +114,7 @@ Make a new file in the root of the code directory for Gunicorn configuration : `
           'AZURE_CONTAINER=',
           'EVOLVE_SECRET_KEY=',
           'EVOLVE_ALLOWED_HOSTS=',
-          'EVOLVE_DEBUG='
+          'EVOLVE_DEBUG=',
           'EVOLVE_SECRET_KEY='
     ]
 
