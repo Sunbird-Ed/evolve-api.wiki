@@ -71,7 +71,7 @@ Create a Python virtual environment :
 
 Activate the virtual environment : 
 
-`source ~/env/bin/activate`
+`source env/bin/activate`
 
 Install Gunicorn : 
 
