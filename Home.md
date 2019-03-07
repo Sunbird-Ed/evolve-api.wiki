@@ -128,7 +128,7 @@ Create a systemd service : `vi /etc/systemd/system/evolve.service` with the foll
     [Service]
     User=ubuntu
     Restart=on-failure
-    WorkingDirectory=/home/ubuntu/django-project
+    WorkingDirectory=/home/ubuntu/django-project/Ek-Step-Evolve
     Environment="PATH=/home/ubuntu/django-project/env/bin"
     ExecStart=/home/ubuntu/django-project/env/bin/gunicorn -c /home/ubuntu/django-project/Ek-Step-Evolve/gunicorn.conf -w 4 -b 0.0.0.0:5000 evolve.wsgi:application
     
