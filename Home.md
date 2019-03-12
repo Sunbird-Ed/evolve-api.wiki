@@ -141,7 +141,15 @@ Create a systemd service : `vi /etc/systemd/system/evolve.service` with the foll
 
 `sudo service evolve start && sudo systemctl enable evolve.service`
 
-15. NGINX Setup :
+15. Add the assets folder for static PDFs:
+
+`sudo mkdir /var/www/assets`
+
+`sudo chmod -R 755 /var/www/assets`
+
+`sudo chown -R www-data:www-data /var/www/assets`
+
+16. NGINX Setup :
 
 Edit default in /etc/nginx/sites-available/ : 
 
@@ -171,7 +179,7 @@ Edit default in /etc/nginx/sites-available/ :
             }
     }
 
-16. Restart Nginx : 
+17. Restart Nginx : 
 
 `sudo service nginx restart`
 
