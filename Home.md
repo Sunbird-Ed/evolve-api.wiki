@@ -155,6 +155,10 @@ Edit default in /etc/nginx/sites-available/ :
            index index.html index.htm;
     
            server_name _; # Replace the underscore with your domain name
+
+           location /assets {
+                alias /var/www/assets/;
+           }
     
            location /api {
                    rewrite ^/api/?(.*) /$1 break;
